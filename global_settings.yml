@@ -1,10 +1,7 @@
 object_type: "global_settings"
 overrides:
   "xmla.auth.token.enabled": true
-  "tableau.pgwire.client.protocol": atscale_pgwire 
-  "tableau.connector.type": atscale_pgwire 
-  "tableau.pgwire.authentication": oauth
-  "load.balancer.keycloak.url" : "https://app-liybkai-gs56806.atscalehosted.com/auth"
+  "feature.support-bundle.new-ui.enabled": false
  
  
  
